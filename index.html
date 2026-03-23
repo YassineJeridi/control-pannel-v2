@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBS Billiard Control</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/obs-websocket-js@5.0.4/dist/obs-ws.min.js"></script>
+</head>
+
+<body>
+    <div class="background-animation"></div>
+
+    <div class="container">
+        <header class="glass-card">
+            <div class="header-content">
+                <div class="brand">
+                    <div class="brand-icon">🎱</div>
+                    <h1>Billiard Stream Control</h1>
+                </div>
+                <div class="status-wrapper">
+                    <div id="status" class="status disconnected">
+                        <div class="status-indicator"></div>
+                        <span class="status-text">Connecting...</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="section-container">
+                <div class="card glass-card players-card">
+                    <div class="card-header">
+                        <h3><span class="card-icon">👥</span>Player Management</h3>
+                    </div>
+                    <div class="player-grid">
+                        <!-- Player 1 Column -->
+                        <div class="player-column">
+                            <div class="player-header">
+                                <h4>Player 1</h4>
+                                <div class="player-number">1</div>
+                            </div>
+                            <div class="player-details">
+                                <div class="flag-container">
+                                    <img src="asstes/flag/TN.png" alt="P1 Flag" id="player1-flag" class="flag">
+                                    <div class="flag-glow"></div>
+                                </div>
+                                <select id="player1-name" class="player-select">
+                                    <option value="">Select Player...</option>
+                                </select>
+                            </div>
+                            <div class="score-container">
+                                <label for="player1-score">Score</label>
+                                <input type="number" id="player1-score" value="0" min="0" class="score-input">
+                            </div>
+                            <div class="color-container">
+                                <label for="player1-color">Player Color</label>
+                                <input type="color" id="player1-color" value="#ff0844" class="color-input">
+                            </div>
+                        </div>
+
+                        <!-- Player 2 Column -->
+                        <div class="player-column">
+                            <div class="player-header">
+                                <h4>Player 2</h4>
+                                <div class="player-number">2</div>
+                            </div>
+                            <div class="player-details">
+                                <div class="flag-container">
+                                    <img src="asstes/flag/TN.png" alt="P2 Flag" id="player2-flag" class="flag">
+                                    <div class="flag-glow"></div>
+                                </div>
+                                <select id="player2-name" class="player-select">
+                                    <option value="">Select Player...</option>
+                                </select>
+                            </div>
+                            <div class="score-container">
+                                <label for="player2-score">Score</label>
+                                <input type="number" id="player2-score" value="0" min="0" class="score-input">
+                            </div>
+                            <div class="color-container">
+                                <label for="player2-color">Player Color</label>
+                                <input type="color" id="player2-color" value="#0844ff" class="color-input">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card glass-card camera-card">
+                    <div class="card-header">
+                        <h3><span class="card-icon">📹</span>Camera Control</h3>
+                    </div>
+                    <div class="button-group">
+                        <button id="cam1-btn" class="camera-btn">
+                            <span class="btn-icon">📷</span>
+                            <span class="btn-text">Camera 1</span>
+                            <div class="btn-ripple"></div>
+                        </button>
+                        <button id="cam2-btn" class="camera-btn">
+                            <span class="btn-icon">🎥</span>
+                            <span class="btn-text">Camera 2</span>
+                            <div class="btn-ripple"></div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- New Game Settings Section -->
+            <div class="section-container">
+                <div class="card glass-card game-settings-card">
+                    <div class="card-header">
+                        <h3><span class="card-icon">⚙️</span>Game Settings</h3>
+                    </div>
+                    <div class="settings-grid">
+                        <div class="setting-item">
+                            <label for="race-to">Race To:</label>
+                            <select id="race-to" class="race-select">
+                                <option value="9" selected>9</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                                <option value="13">13</option>
+                            </select>
+                        </div>
+                        <div class="setting-item">
+                            <label>Turn Arrow:</label>
+                            <div class="arrow-controls">
+                                <button id="left-arrow-btn" class="arrow-btn active">
+                                    <span class="btn-icon">⬅️</span>
+                                    <span class="btn-text">Left</span>
+                                </button>
+                                <button id="right-arrow-btn" class="arrow-btn">
+                                    <span class="btn-icon">➡️</span>
+                                    <span class="btn-text">Right</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card glass-card scene-control-card">
+                    <div class="card-header">
+                        <h3><span class="card-icon">🎬</span>Scene Control</h3>
+                    </div>
+                    <div class="scene-controls">
+                        <div class="control-group">
+                            <label for="scene-select">Current Scene:</label>
+                            <select id="scene-select" class="scene-select">
+                                <option value="">Loading scenes...</option>
+                            </select>
+                        </div>
+                        <div class="control-group">
+                            <label for="transition-select">Transition:</label>
+                            <select id="transition-select" class="transition-select">
+                                <option value="">Loading transitions...</option>
+                            </select>
+                        </div>
+                        <button id="transition-btn" class="transition-btn">
+                            <span class="btn-icon">🔄</span>
+                            <span class="btn-text">Apply Transition</span>
+                            <div class="btn-ripple"></div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card glass-card balls-card">
+                <div class="card-header balls-header">
+                    <h3><span class="card-icon">🎯</span>Balls Management (<span id="race-display">Race to 9</span>)
+                    </h3>
+                    <button id="reset-balls" class="reset-btn">
+                        <span class="btn-icon">🔄</span>
+                        <span class="btn-text">Reset Balls</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </div>
+
+                <div id="balls-container" class="balls-grid">
+                    <!-- Ball buttons will be generated by script.js -->
+                </div>
+            </div>
+
+            <!-- Sponsor Control -->
+            <section class="glass-card card">
+                <div class="card-header">
+                    <h3><span class="card-icon">📺</span>Sponsor Management</h3>
+                </div>
+
+                    <div class="sponsors-grid">
+                        <button class="sponsor-btn" id="blue-island-btn" onclick="showSponsorPub('BLUE ISLAND')">
+                            📺 BLUE ISLAND
+                        </button>
+                        <button class="sponsor-btn" id="ble-dore-btn" onclick="showSponsorPub('Blé Doré')">
+                            🌾 Blé Doré
+                        </button>
+                        <button class="sponsor-btn" id="golden-alu-btn" onclick="showSponsorPub('GOLDEN ALU')">
+                            ⚡ GOLDEN ALU
+                        </button>
+                        <button class="sponsor-btn" id="peri-btn" onclick="showSponsorPub('peri')">
+                            💧 peri
+                        </button>
+                        <button class="sponsor-btn" id="rbm-protect-btn" onclick="showSponsorPub('RBM PROTECT')">
+                            🛡️ RBM PROTECT
+                        </button>
+                        <button class="sponsor-btn" id="taom-btn" onclick="showSponsorPub('TAOM')">
+                            🎯 TAOM
+                        </button>
+                        <button class="sponsor-btn" id="youtube-btn" onclick="showSponsorPub('Youtube Transition')">
+                            🎬 🎥 🔴 ▶ youtube
+                        </button>
+                        <!-- Add your new Redix transition button -->
+                        <button class="sponsor-btn" id="redix-transition-btn" onclick="showSponsorPub('Timeline 1 redix transition')">
+                            🎬 📺 Redix Transition
+                        </button>
+                    </div>
+
+
+                <div class="sponsor-status" id="sponsor-status">
+                    All sponsors hidden
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Ball Selection Popup Modal -->
+    <div id="ball-popup-overlay" class="popup-overlay">
+        <div class="popup-modal">
+            <div class="popup-header">
+                <h3>🎱 Assign Ball <span id="popup-ball-number"></span></h3>
+                <button id="popup-close" class="popup-close-btn">&times;</button>
+            </div>
+
+            <div class="popup-content">
+                <div class="popup-subtitle">Select which player gets this ball:</div>
+
+                <div class="player-selection-grid">
+                    <div class="player-option" id="popup-player1-option">
+                        <div class="player-info">
+                            <div class="player-header-mini">
+                                <span class="player-label">Player 1</span>
+                                <div class="player-number-mini">1</div>
+                            </div>
+                            <div class="player-name" id="popup-player1-name">No player selected</div>
+                            <div class="player-color-display">
+                                <div class="color-preview" id="popup-player1-color"></div>
+                                <span class="color-hex" id="popup-player1-hex">#ff0844</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="player-option" id="popup-player2-option">
+                        <div class="player-info">
+                            <div class="player-header-mini">
+                                <span class="player-label">Player 2</span>
+                                <div class="player-number-mini">2</div>
+                            </div>
+                            <div class="player-name" id="popup-player2-name">No player selected</div>
+                            <div class="player-color-display">
+                                <div class="color-preview" id="popup-player2-color"></div>
+                                <span class="color-hex" id="popup-player2-hex">#0844ff</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="popup-actions">
+                <button id="popup-confirm" class="popup-btn confirm-btn" disabled>
+                    <span class="btn-icon">✅</span>
+                    <span class="btn-text">Confirm Assignment</span>
+                </button>
+                <button id="popup-reset" class="popup-btn reset-btn">
+                    <span class="btn-icon">🔄</span>
+                    <span class="btn-text">Reset Ball</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

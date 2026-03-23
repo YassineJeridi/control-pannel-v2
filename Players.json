@@ -1,0 +1,420 @@
+{
+  "Players": [
+    {
+      "name": "Ahmed   Ben Ali",
+      "flag": "TN"
+    },
+    {
+      "name": "Fatima   Bouchard",
+      "flag": "FR"
+    },
+    {
+      "name": "Youssef   Hadj",
+      "flag": "DZ"
+    },
+    {
+      "name": "Leila   Trabelsi",
+      "flag": "TN"
+    },
+    {
+      "name": "Mohamed   Benali",
+      "flag": "DZ"
+    },
+    {
+      "name": "Sophie   Dubois",
+      "flag": "FR"
+    },
+    {
+      "name": "Karim   Essid",
+      "flag": "TN"
+    },
+    {
+      "name": "Amina   Meziane",
+      "flag": "DZ"
+    },
+    {
+      "name": "Pierre   Martin",
+      "flag": "FR"
+    },
+    {
+      "name": "Nour   Khelifi",
+      "flag": "TN"
+    },
+    {
+      "name": "Rachid   Benaissa",
+      "flag": "DZ"
+    },
+    {
+      "name": "Marie   Leroy",
+      "flag": "FR"
+    },
+    {
+      "name": "Sami   Ouali",
+      "flag": "TN"
+    },
+    {
+      "name": "Zineb   Benabdallah",
+      "flag": "DZ"
+    },
+    {
+      "name": "Jean   Moreau",
+      "flag": "FR"
+    },
+    {
+      "name": "Ines   Jebali",
+      "flag": "TN"
+    },
+    {
+      "name": "Omar   Belaidi",
+      "flag": "DZ"
+    },
+    {
+      "name": "Claire   Bernard",
+      "flag": "FR"
+    },
+    {
+      "name": "Mehdi   Gharbi",
+      "flag": "TN"
+    },
+    {
+      "name": "Samia   Bouzid",
+      "flag": "DZ"
+    },
+    {
+      "name": "Nicolas   Laurent",
+      "flag": "FR"
+    },
+    {
+      "name": "Rim   Nasri",
+      "flag": "TN"
+    },
+    {
+      "name": "Farid   Hamidi",
+      "flag": "DZ"
+    },
+    {
+      "name": "Emilie   Thomas",
+      "flag": "FR"
+    },
+    {
+      "name": "Aymen   Brahimi",
+      "flag": "TN"
+    },
+    {
+      "name": "Khadija   Zeroual",
+      "flag": "DZ"
+    },
+    {
+      "name": "Antoine   Petit",
+      "flag": "FR"
+    },
+    {
+      "name": "Mariem   Ghanmi",
+      "flag": "TN"
+    },
+    {
+      "name": "Abdelkader   Saadi",
+      "flag": "DZ"
+    },
+    {
+      "name": "Julie   Rousseau",
+      "flag": "FR"
+    },
+    {
+      "name": "Hamza   Maaloul",
+      "flag": "TN"
+    },
+    {
+      "name": "Nadia   Cherif",
+      "flag": "DZ"
+    },
+    {
+      "name": "David   Moreau",
+      "flag": "FR"
+    },
+    {
+      "name": "Yasmine   Chaabani",
+      "flag": "TN"
+    },
+    {
+      "name": "Tahar   Benali",
+      "flag": "DZ"
+    },
+    {
+      "name": "Sarah   Blanc",
+      "flag": "FR"
+    },
+    {
+      "name": "Rami   Agrebi",
+      "flag": "TN"
+    },
+    {
+      "name": "Houda   Messaoudi",
+      "flag": "DZ"
+    },
+    {
+      "name": "Louis   Garcia",
+      "flag": "FR"
+    },
+    {
+      "name": "Dorra   Sfar",
+      "flag": "TN"
+    },
+    {
+      "name": "Kamel   Benaissa",
+      "flag": "DZ"
+    },
+    {
+      "name": "Celine   Lambert",
+      "flag": "FR"
+    },
+    {
+      "name": "Wael   Haddad",
+      "flag": "TN"
+    },
+    {
+      "name": "Aicha   Boukhelifa",
+      "flag": "DZ"
+    },
+    {
+      "name": "Thomas   Robert",
+      "flag": "FR"
+    },
+    {
+      "name": "Maha   Jouini",
+      "flag": "TN"
+    },
+    {
+      "name": "Nordine   Amrani",
+      "flag": "DZ"
+    },
+    {
+      "name": "Isabelle   Simon",
+      "flag": "FR"
+    },
+    {
+      "name": "Fares   Mahjoub",
+      "flag": "TN"
+    },
+    {
+      "name": "Soraya   Belhadj",
+      "flag": "DZ"
+    },
+    {
+      "name": "Paul   Michel",
+      "flag": "FR"
+    },
+    {
+      "name": "Cyrine   Belgacem",
+      "flag": "TN"
+    },
+    {
+      "name": "Bilal   Boudiaf",
+      "flag": "DZ"
+    },
+    {
+      "name": "Pauline   Roux",
+      "flag": "FR"
+    },
+    {
+      "name": "Zied   Hammami",
+      "flag": "TN"
+    },
+    {
+      "name": "Malika   Khemis",
+      "flag": "DZ"
+    },
+    {
+      "name": "Vincent   Fournier",
+      "flag": "FR"
+    },
+    {
+      "name": "Amira   Charfi",
+      "flag": "TN"
+    },
+    {
+      "name": "Hicham   Benabdellah",
+      "flag": "DZ"
+    },
+    {
+      "name": "Camille   Girard",
+      "flag": "FR"
+    },
+    {
+      "name": "Eya   Cherif",
+      "flag": "TN"
+    },
+    {
+      "name": "Yacine   Hadjar",
+      "flag": "DZ"
+    },
+    {
+      "name": "Julien   Bonnet",
+      "flag": "FR"
+    },
+    {
+      "name": "Salma   Bouzaiene",
+      "flag": "TN"
+    },
+    {
+      "name": "Sofiane   Mebarki",
+      "flag": "DZ"
+    },
+    {
+      "name": "Manon   Durand",
+      "flag": "FR"
+    },
+    {
+      "name": "Arij   Kharrat",
+      "flag": "TN"
+    },
+    {
+      "name": "Reda   Boualem",
+      "flag": "DZ"
+    },
+    {
+      "name": "Lucas   Morel",
+      "flag": "FR"
+    },
+    {
+      "name": "Imen   Baccouche",
+      "flag": "TN"
+    },
+    {
+      "name": "Nassim   Belkacem",
+      "flag": "DZ"
+    },
+    {
+      "name": "Laura   Lemoine",
+      "flag": "FR"
+    },
+    {
+      "name": "Chadi   Mejri",
+      "flag": "TN"
+    },
+    {
+      "name": "Lamia   Bendaoud",
+      "flag": "DZ"
+    },
+    {
+      "name": "Maxime   Fabre",
+      "flag": "FR"
+    },
+    {
+      "name": "Chaima   Jlassi",
+      "flag": "TN"
+    },
+    {
+      "name": "Amine   Bensalem",
+      "flag": "DZ"
+    },
+    {
+      "name": "Oceane   Muller",
+      "flag": "FR"
+    },
+    {
+      "name": "Moez   Dridi",
+      "flag": "TN"
+    },
+    {
+      "name": "Yasmine   Bouaziz",
+      "flag": "DZ"
+    },
+    {
+      "name": "Clement   Legrand",
+      "flag": "FR"
+    },
+    {
+      "name": "Sarra   Makni",
+      "flag": "TN"
+    },
+    {
+      "name": "Walid   Benamara",
+      "flag": "DZ"
+    },
+    {
+      "name": "Emma   Roy",
+      "flag": "FR"
+    },
+    {
+      "name": "Oussama   Fakhfakh",
+      "flag": "TN"
+    },
+    {
+      "name": "Meriem   Taibi",
+      "flag": "DZ"
+    },
+    {
+      "name": "Hugo   Gauthier",
+      "flag": "FR"
+    },
+    {
+      "name": "Dorsaf   Sellami",
+      "flag": "TN"
+    },
+    {
+      "name": "Adel   Boudjelal",
+      "flag": "DZ"
+    },
+    {
+      "name": "Lea   Bertrand",
+      "flag": "FR"
+    },
+    {
+      "name": "Montassar   Hamdi",
+      "flag": "TN"
+    },
+    {
+      "name": "Sihem   Benaissa",
+      "flag": "DZ"
+    },
+    {
+      "name": "Romain   Chevalier",
+      "flag": "FR"
+    },
+    {
+      "name": "Hajer   Boujemaa",
+      "flag": "TN"
+    },
+    {
+      "name": "Djamel   Ferhat",
+      "flag": "DZ"
+    },
+    {
+      "name": "Chloé   Masson",
+      "flag": "FR"
+    },
+    {
+      "name": "Seif   Bouslama",
+      "flag": "TN"
+    },
+    {
+      "name": "Samira   Benali",
+      "flag": "DZ"
+    },
+    {
+      "name": "Alexandre   Andre",
+      "flag": "FR"
+    },
+    {
+      "name": "Malek   Cheikh",
+      "flag": "TN"
+    },
+    {
+      "name": "Faouzi   Hammoudi",
+      "flag": "DZ"
+    },
+    {
+      "name": "Marine   Blanchard",
+      "flag": "FR"
+    },
+    {
+      "name": "Ghada   Sassi",
+      "flag": "TN"
+    },
+    {
+      "name": "Ismail   Boumediene",
+      "flag": "DZ"
+    }
+  ]
+}
